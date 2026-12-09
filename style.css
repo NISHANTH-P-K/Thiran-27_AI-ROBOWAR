@@ -469,7 +469,7 @@ h1 .headline-dot {
 
 .stats {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   border: 1px solid var(--border);
   background: #07111b;
   border-radius: 10px;
