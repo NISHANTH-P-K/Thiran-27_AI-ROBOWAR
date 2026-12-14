@@ -2150,7 +2150,9 @@ h1 .headline-dot {
 .button-outline {
   border-color: rgba(23, 85, 167, .28);
   background: #F3FAF6;
-  color: #1755A7
+  color: #1755A7;
+  padding-left: 15px;
+  padding-right: 15px
 }
 
 .hero-note {
