@@ -323,6 +323,26 @@ h1 .headline-dot {
   box-shadow: 0 8px 26px #1755A733
 }
 
+.blink-highlight{
+    background: #ffd026 !important;
+    color: #004c21 !important;
+    border: 2px solid #FFFFFF;
+    font-weight: 700;
+    box-shadow: 0 0 12px rgba(248, 196, 1, 0.5);
+    animation: blinkHighlight 1s infinite ease-in-out;
+}
+
+@keyframes blinkHighlight {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 12px rgba(248, 196, 1, 0.5);
+    }
+    50% {
+        transform: scale(1.08);
+        box-shadow: 0 0 24px rgba(248, 196, 1, 0.9);
+    }
+}
+
 .button-outline {
   border: 1px solid var(--border);
   background: #09131e;
